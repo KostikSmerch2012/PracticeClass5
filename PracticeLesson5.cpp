@@ -3,7 +3,7 @@
 #include <iostream>
 using namespace std;
 
-void romanToInt() {
+void task5_1() {
     string s;
     cout << "Add roman number: ";
     cin >> s;
@@ -27,7 +27,17 @@ void romanToInt() {
 }
 
 int main () {
-  romanToInt();
+  int i;
+  cout << "Выбери таску 1-6: ";
+  cin >> i;
+  switch (i) {
+    default:
+    cout << "Нет такого";
+    break;
+    case 1:
+      task5_1();
+      break;
+  }
   return 0;
 }
 
